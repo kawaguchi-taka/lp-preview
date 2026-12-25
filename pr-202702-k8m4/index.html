@@ -4,31 +4,37 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <title>ご招待｜年間5,000万円を売り上げる、クリエイター生存戦略（限定10名）</title>
-  <meta name="description" content="スキルスキップのPRに長期的に取り組んでくださっているパートナー様・成果実績者様へ。限定10名の完全招待制オフ会のご案内です。">
+  <title>スキルスキップ 特別パートナーオフ会｜年間5,000万円のクリエイター生存戦略（限定10名）</title>
+  <meta name="description" content="スキルスキップのPRで成果を出している方・長期パートナー様限定10名をご招待。年間5,000万円を売り上げるしょうごっこによる特別勉強会＆クローズド交流会。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/yakuhanjp@3.4.1/dist/css/yakuhanjp.min.css">
   <style>
     :root {
-      --paper: #f7f5f0;
-      --white: #ffffff;
-      --ink: #141312;
-      --ink-soft: #4a4640;
-      --ink-mute: #7c766d;
-      --dark: #131312;
-      --dark-ink: #f3f0ea;
-      --dark-mute: #a8a298;
-      --line: #dcd7ce;
-      --line-dark: rgba(255, 255, 255, 0.16);
-      --accent: #9a6938;
-      --serif: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-      --en: 'Cormorant Garamond', Georgia, serif;
-      --sans: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
-      --container: 1000px;
+      --bg: #0a0a0a;
+      --panel: #121110;
+      --ink: #ece8df;
+      --dim: #c6c0b5;
+      --key: #cdb188;
+      --hair: rgba(236, 232, 223, 0.18);
+      --hair2: rgba(236, 232, 223, 0.1);
+
+      --paper: #f2efe8;
+      --paper2: #faf8f3;
+      --paper-ink: #181410;
+      --paper-sub: #3c362e;
+      --gold-deep: #7d5e2c;
+
+      --serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+      --sans: YakuHanJP, "Noto Sans JP", "Hiragino Sans", -apple-system, sans-serif;
+      --didot: "Bodoni Moda", Georgia, serif;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     *, *::before, *::after {
+      margin: 0;
+      padding: 0;
       box-sizing: border-box;
     }
 
@@ -37,20 +43,22 @@
     }
 
     body {
-      margin: 0;
-      background: var(--white);
+      background: var(--bg);
       color: var(--ink);
       font-family: var(--sans);
-      font-size: 15px;
-      line-height: 1.95;
-      -webkit-font-smoothing: antialiased;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.9;
+      letter-spacing: 0.04em;
       font-feature-settings: "palt" 1;
-      overflow-wrap: break-word;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
     img {
-      display: block;
       max-width: 100%;
+      display: block;
     }
 
     a {
@@ -58,900 +66,1065 @@
       text-decoration: none;
     }
 
-    .phrase {
+    .nb {
       display: inline-block;
     }
 
-    .wrap {
-      width: 100%;
-      max-width: var(--container);
-      margin: 0 auto;
-      padding: 0 36px;
+    /* Tone switch: Light Paper Section */
+    .tone-paper {
+      --bg: var(--paper);
+      --panel: var(--paper2);
+      --ink: var(--paper-ink);
+      --dim: var(--paper-sub);
+      --key: var(--gold-deep);
+      --hair: rgba(24, 20, 16, 0.18);
+      --hair2: rgba(24, 20, 16, 0.11);
+      background: var(--paper);
+      color: var(--paper-ink);
     }
 
-    /* Header: minimal, no rounded pill buttons */
+    .tone-dark {
+      background: #0a0a0a;
+      color: #ece8df;
+    }
+
+    /* Header */
     .site-header {
-      width: 100%;
-      background: rgba(255, 255, 255, 0.96);
-      border-bottom: 1px solid var(--line);
-      position: sticky;
+      position: fixed;
       top: 0;
-      z-index: 40;
-      backdrop-filter: blur(8px);
-    }
-
-    .header-inner {
-      max-width: var(--container);
-      margin: 0 auto;
-      padding: 0 36px;
-      height: 70px;
+      left: 0;
+      width: 100%;
+      z-index: 100;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
       gap: 16px;
+      padding: 14px clamp(18px, 4.5vw, 48px);
+      background: rgba(10, 10, 10, 0.84);
+      border-bottom: 1px solid rgba(236, 232, 223, 0.12);
+      backdrop-filter: blur(10px);
     }
 
-    .brand img {
-      height: 19px;
-      width: auto;
-    }
-
-    .brand-sep {
-      width: 1px;
-      height: 14px;
-      background: var(--line);
-    }
-
-    .brand-sub {
-      font-size: 11px;
-      letter-spacing: 0.14em;
-      color: var(--ink-mute);
-      white-space: nowrap;
-    }
-
-    .nav-link {
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      padding-bottom: 4px;
-      border-bottom: 1.5px solid var(--ink);
-      white-space: nowrap;
-      transition: opacity 0.2s ease;
-    }
-
-    .nav-link:hover {
-      opacity: 0.6;
-    }
-
-    /* Hero: Editorial Split Spread (Desktop) / Full-bleed Poster (Mobile) */
-    .hero {
-      background: var(--dark);
-      color: var(--dark-ink);
-      overflow: hidden;
-    }
-
-    .hero-spread {
-      max-width: 1160px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      min-height: 620px;
-    }
-
-    .hero-copy {
-      padding: 72px 48px 64px 56px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-    }
-
-    .hero-meta-top {
+    .logo-wrap {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
+      min-height: 40px;
+    }
+
+    .logo-wrap img {
+      height: 18px;
+      width: auto;
+      filter: brightness(0) invert(1);
+      opacity: 0.94;
+    }
+
+    .logo-tag {
+      font-family: var(--didot);
       font-size: 11px;
-      letter-spacing: 0.18em;
-      color: var(--dark-mute);
-      margin-bottom: 44px;
+      letter-spacing: 0.2em;
+      color: #cdb188;
+      border-left: 1px solid rgba(236, 232, 223, 0.22);
+      padding-left: 12px;
+      white-space: nowrap;
     }
 
-    .hero-meta-top::before {
-      content: "";
-      width: 28px;
-      height: 1px;
-      background: var(--accent);
-      flex-shrink: 0;
+    .gnav {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2vw, 26px);
+      margin-left: auto;
+      margin-right: clamp(12px, 2vw, 24px);
     }
 
-    .hero-kicker {
-      font-size: 13px;
-      letter-spacing: 0.12em;
-      color: #cbb08b;
-      margin: 0 0 18px;
-      font-weight: 500;
-    }
-
-    .hero-title {
-      font-family: var(--serif);
-      font-size: clamp(24px, 2.9vw, 36px);
-      font-weight: 600;
-      line-height: 1.5;
-      letter-spacing: 0.03em;
-      margin: 0 0 26px;
-      color: #ffffff;
-    }
-
-    .hero-lead {
-      font-size: 14px;
-      line-height: 2;
-      color: #c8c3ba;
-      margin: 0 0 40px;
-      max-width: 460px;
-    }
-
-    .hero-action {
+    .gnav a {
+      font-size: 13.5px;
+      letter-spacing: 0.1em;
+      color: #ece8df;
+      opacity: 0.86;
+      min-height: 40px;
       display: inline-flex;
       align-items: center;
-      gap: 18px;
-      padding: 16px 32px;
-      background: #ffffff;
-      color: #141312;
+      white-space: nowrap;
+      transition: opacity 0.2s ease, color 0.2s ease;
+    }
+
+    .gnav a:hover {
+      opacity: 1;
+      color: #cdb188;
+    }
+
+    .nav-cta {
       font-size: 13.5px;
       font-weight: 700;
-      letter-spacing: 0.1em;
-      width: fit-content;
+      letter-spacing: 0.12em;
+      color: #141210;
+      background: #cdb188;
+      border: 1px solid #cdb188;
+      border-radius: 999px;
+      padding: 0 22px;
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
       transition: background 0.2s ease, color 0.2s ease;
     }
 
-    .hero-action:hover {
-      background: #e9e4db;
+    .nav-cta:hover {
+      background: transparent;
+      color: #cdb188;
     }
 
-    .hero-action-arrow {
-      font-family: var(--en);
-      font-size: 18px;
-      line-height: 1;
+    @media (max-width: 920px) {
+      .gnav {
+        display: none;
+      }
     }
 
-    .hero-foot-strip {
-      margin-top: 52px;
+    @media (max-width: 520px) {
+      .logo-tag {
+        display: none;
+      }
+
+      .nav-cta {
+        font-size: 12.5px;
+        padding: 0 16px;
+        min-height: 38px;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 680px;
+      padding-top: 86px;
+      background: radial-gradient(120% 100% at 75% 15%, #1d1b17 0%, #0a0a0a 62%);
+      color: #ece8df;
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+    }
+
+    .hero-grid {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 clamp(18px, 4.5vw, 52px);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(24px, 4vw, 48px);
+      align-items: center;
+    }
+
+    .hero-body {
+      padding: clamp(32px, 5vw, 64px) 0 clamp(44px, 6vw, 72px);
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-kicker {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      color: #ece8df;
+      opacity: 0.92;
+      margin-bottom: 22px;
+    }
+
+    .hero-kicker::before {
+      content: "";
+      width: 36px;
+      height: 1px;
+      background: #cdb188;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(34px, 5.2vw, 62px);
+      line-height: 1.24;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+    }
+
+    .hero h1 .l1 {
+      display: block;
+    }
+
+    .hero h1 .l2 {
+      display: block;
+      padding-left: 0.35em;
+    }
+
+    .hero h1 .l3 {
+      display: block;
+      padding-left: 0.12em;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: #cdb188;
+    }
+
+    .hero-lead {
+      margin-top: 26px;
+      font-size: clamp(14.5px, 1.4vw, 16.5px);
+      line-height: 2;
+      color: #dcd6cb;
+      max-width: 520px;
+    }
+
+    .fv-cta {
+      display: inline-grid;
+      justify-items: center;
+      gap: 2px;
+      margin-top: 30px;
+      padding: 15px 38px 13px;
+      border-radius: 999px;
+      background: #cdb188;
+      color: #141210;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+      transition: transform 0.2s var(--ease), filter 0.2s ease;
+    }
+
+    .fv-cta:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .fv-cta .lbl {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+
+    .fv-cta small {
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      opacity: 0.86;
+    }
+
+    .hero-meta {
+      margin-top: 34px;
       padding-top: 20px;
-      border-top: 1px solid var(--line-dark);
+      border-top: 1px solid rgba(236, 232, 223, 0.16);
       display: flex;
       flex-wrap: wrap;
-      gap: 12px 28px;
-      font-size: 12px;
-      letter-spacing: 0.06em;
-      color: var(--dark-mute);
+      gap: 10px 26px;
+      font-size: 13.5px;
+      color: #c6c0b5;
     }
 
-    .hero-foot-strip strong {
-      color: var(--dark-ink);
-      font-weight: 500;
+    .hero-meta strong {
+      color: #ffffff;
+      font-weight: 600;
       margin-left: 6px;
     }
 
-    .hero-visual {
+    .hero-photo-col {
       position: relative;
-      background: #9ca9b2;
-      min-height: 540px;
+      align-self: end;
+      display: flex;
+      justify-content: center;
+      padding-top: 20px;
     }
 
-    .hero-visual img {
+    .hero-photo-frame {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: #9ca9b2;
+    }
+
+    .hero-photo-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: 50% 18%;
+      filter: contrast(1.03) saturate(0.92);
     }
 
-    .hero-visual-caption {
+    .hero-photo-frame::after {
+      content: "";
       position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(10, 10, 10, 0.04) 45%, rgba(10, 10, 10, 0.84) 100%);
+    }
+
+    .hero-photo-tag {
+      position: absolute;
+      left: 20px;
       right: 20px;
       bottom: 18px;
-      padding: 6px 12px;
-      background: rgba(19, 19, 18, 0.72);
-      color: #f3f0ea;
-      font-size: 11px;
-      letter-spacing: 0.12em;
-      backdrop-filter: blur(4px);
-    }
-
-    /* Section 1: Letter & Key Numbers (Pure White, Asymmetric Grid) */
-    .sec-letter {
-      padding: 96px 0 88px;
-      background: var(--white);
-    }
-
-    .editorial-grid {
-      display: grid;
-      grid-template-columns: 240px 1fr;
-      gap: 48px;
-      align-items: start;
-    }
-
-    .sec-label {
-      padding-top: 6px;
-    }
-
-    .sec-num {
-      display: block;
-      font-family: var(--en);
-      font-size: 13px;
-      letter-spacing: 0.2em;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-
-    .sec-label h2 {
-      font-family: var(--serif);
-      font-size: 18px;
-      font-weight: 600;
-      line-height: 1.6;
-      letter-spacing: 0.06em;
-      margin: 0;
-    }
-
-    .letter-headline {
-      font-family: var(--serif);
-      font-size: 26px;
-      font-weight: 600;
-      line-height: 1.65;
-      letter-spacing: 0.03em;
-      margin: 0 0 28px;
-    }
-
-    .letter-body p {
-      margin: 0 0 20px;
-      font-size: 15px;
-      line-height: 2.1;
-      color: var(--ink-soft);
-    }
-
-    .letter-body p:last-child {
-      margin-bottom: 0;
-    }
-
-    /* Typographic Fact Strip (No Cards, Only Hairlines & Scale) */
-    .fact-band {
-      margin-top: 72px;
-      border-top: 1px solid var(--ink);
-      border-bottom: 1px solid var(--line);
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
-
-    .fact-col {
-      padding: 34px 28px 34px 0;
-    }
-
-    .fact-col + .fact-col {
-      padding-left: 28px;
-      border-left: 1px solid var(--line);
-    }
-
-    .fact-label {
-      display: block;
-      font-size: 11px;
-      letter-spacing: 0.14em;
-      color: var(--ink-mute);
-      margin-bottom: 12px;
-    }
-
-    .fact-value {
-      font-family: var(--serif);
-      font-size: 34px;
-      font-weight: 600;
-      line-height: 1.2;
-      letter-spacing: 0.02em;
-      margin: 0 0 12px;
-      color: var(--ink);
-    }
-
-    .fact-value span {
-      font-size: 17px;
-      font-weight: 500;
-      margin-left: 3px;
-    }
-
-    .fact-desc {
-      font-size: 13px;
-      line-height: 1.85;
-      color: var(--ink-soft);
-      margin: 0;
-    }
-
-    /* Section 2: Special Session (Dark Monochrome Band, No Cards) */
-    .sec-session {
-      background: var(--dark);
-      color: var(--dark-ink);
-      padding: 96px 0;
-    }
-
-    .sec-session .sec-label h2 {
+      z-index: 2;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
       color: #ffffff;
     }
 
-    .session-intro {
-      margin-bottom: 52px;
-    }
-
-    .session-intro h3 {
-      font-family: var(--serif);
-      font-size: 27px;
-      font-weight: 600;
-      line-height: 1.6;
-      letter-spacing: 0.03em;
-      margin: 0 0 18px;
-      color: #ffffff;
-    }
-
-    .session-intro p {
-      font-size: 14.5px;
-      line-height: 2;
-      color: var(--dark-mute);
-      margin: 0;
-    }
-
-    .session-rows {
-      border-top: 1px solid var(--line-dark);
-    }
-
-    .session-row {
-      display: grid;
-      grid-template-columns: 76px 1fr;
-      gap: 20px;
-      padding: 32px 0;
-      border-bottom: 1px solid var(--line-dark);
-      align-items: start;
-    }
-
-    .session-idx {
-      font-family: var(--en);
-      font-size: 38px;
+    .hero-photo-tag .role {
+      display: block;
+      font-family: var(--didot);
       font-style: italic;
-      font-weight: 400;
-      line-height: 1;
-      color: #cbb08b;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: #cdb188;
     }
 
-    .session-row h4 {
+    .hero-photo-tag .name {
+      display: block;
       font-family: var(--serif);
-      font-size: 19px;
+      font-size: 21px;
       font-weight: 600;
-      line-height: 1.55;
-      letter-spacing: 0.02em;
-      margin: 0 0 10px;
-      color: #ffffff;
+      line-height: 1.3;
     }
 
-    .session-row p {
-      font-size: 14px;
-      line-height: 1.95;
-      color: #bcb6ac;
-      margin: 0;
-    }
-
-    .off-record {
-      margin-top: 32px;
-      font-size: 12.5px;
-      line-height: 1.9;
-      color: var(--dark-mute);
-      padding-left: 16px;
-      border-left: 2px solid var(--accent);
-    }
-
-    /* Section 3: Full-bleed Venue Photograph & Private Table */
-    .sec-table {
-      background: var(--paper);
-      padding: 0 0 96px;
-    }
-
-    .venue-hero {
-      position: relative;
-      width: 100%;
-      max-width: 1160px;
-      margin: 0 auto 72px;
-    }
-
-    .venue-hero img {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-    }
-
-    .venue-caption {
-      max-width: var(--container);
-      margin: 12px auto 0;
-      padding: 0 36px;
-      font-size: 11.5px;
-      color: var(--ink-mute);
+    .hero-photo-tag .stat {
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: #dcd6cb;
       text-align: right;
+      line-height: 1.5;
     }
 
-    .table-points {
-      margin-top: 36px;
-      padding-top: 28px;
-      border-top: 1px solid var(--line);
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px 36px;
-    }
-
-    .table-point h4 {
-      font-family: var(--serif);
-      font-size: 16px;
-      font-weight: 600;
-      margin: 0 0 8px;
-      color: var(--ink);
-    }
-
-    .table-point p {
-      font-size: 13.5px;
-      line-height: 1.9;
-      color: var(--ink-soft);
-      margin: 0;
-    }
-
-    /* Section 4: Speaker Profile (Editorial Portrait) */
-    .sec-speaker {
-      background: var(--white);
-      padding: 96px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .speaker-layout {
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 52px;
-      align-items: start;
-    }
-
-    .speaker-photo {
-      background: #9aa7b0;
+    /* Section Base + Giant Background Number */
+    section[data-n] {
+      position: relative;
       overflow: hidden;
     }
 
-    .speaker-photo img {
-      width: 100%;
-      aspect-ratio: 3 / 4;
-      object-fit: cover;
-      object-position: center 22%;
+    section[data-n]::before {
+      content: attr(data-n);
+      position: absolute;
+      top: clamp(20px, 4vw, 54px);
+      right: clamp(14px, 5vw, 68px);
+      font-family: var(--didot);
+      font-weight: 400;
+      font-size: clamp(92px, 14vw, 196px);
+      line-height: 0.82;
+      letter-spacing: -0.02em;
+      color: rgba(205, 177, 136, 0.12);
+      pointer-events: none;
+      z-index: 0;
     }
 
-    .speaker-role {
-      font-family: var(--en);
-      font-size: 13px;
-      letter-spacing: 0.2em;
-      color: var(--accent);
-      text-transform: uppercase;
+    .tone-paper[data-n]::before {
+      color: rgba(125, 94, 44, 0.16);
+    }
+
+    .sec {
+      position: relative;
+      z-index: 1;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: clamp(56px, 8vw, 96px) clamp(18px, 5vw, 56px);
+    }
+
+    .shead {
+      display: flex;
+      gap: clamp(14px, 3.2vw, 26px);
+      align-items: flex-start;
+      margin-bottom: clamp(28px, 4.5vw, 48px);
+    }
+
+    .shead .ix {
+      font-family: var(--didot);
+      font-weight: 500;
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1;
+      color: var(--key);
+      flex: none;
+      padding-top: 0.08em;
+    }
+
+    .eyeb {
+      font-family: var(--didot);
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: 0.18em;
+      color: var(--key);
+      margin-bottom: 8px;
+    }
+
+    .htitle {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(28px, 4.4vw, 48px);
+      line-height: 1.38;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+    }
+
+    .htitle em {
+      font-style: normal;
+      color: var(--key);
+    }
+
+    .subn {
+      margin-top: 16px;
+      font-size: clamp(15px, 1.35vw, 16.5px);
+      line-height: 1.95;
+      color: var(--dim);
+      max-width: 680px;
+    }
+
+    /* Statement Band (Paper) */
+    .statement .big {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(28px, 5vw, 54px);
+      line-height: 1.45;
+      letter-spacing: 0.04em;
+      color: var(--paper-ink);
+      margin-bottom: 28px;
+    }
+
+    .statement .big em {
+      font-style: normal;
+      color: var(--gold-deep);
+    }
+
+    .statement .lead {
+      font-size: clamp(15.5px, 1.45vw, 17px);
+      line-height: 2.1;
+      color: var(--paper-ink);
+      max-width: 720px;
+    }
+
+    .statement .lead + .lead {
+      margin-top: 16px;
+      color: var(--paper-sub);
+    }
+
+    /* 01: Invitation & Proof Numbers (Dark) */
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--hair);
+      border-bottom: 1px solid var(--hair);
+      margin-top: 10px;
+    }
+
+    .proof-item {
+      padding: 32px 28px 32px 0;
+    }
+
+    .proof-item + .proof-item {
+      padding-left: 28px;
+      border-left: 1px solid var(--hair);
+    }
+
+    .proof-en {
       display: block;
+      font-family: var(--didot);
+      font-style: italic;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      color: var(--key);
       margin-bottom: 10px;
     }
 
-    .speaker-name {
+    .proof-val {
       font-family: var(--serif);
-      font-size: 28px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      margin: 0 0 6px;
-    }
-
-    .speaker-sub {
-      font-size: 13px;
-      color: var(--ink-mute);
-      margin: 0 0 24px;
-    }
-
-    .speaker-bio {
-      font-size: 14.5px;
-      line-height: 2;
-      color: var(--ink-soft);
-      margin: 0 0 32px;
-    }
-
-    .speaker-quote {
-      margin: 0;
-      padding: 24px 0 0;
-      border-top: 1px solid var(--line);
-      font-family: var(--serif);
-      font-size: 15.5px;
-      line-height: 2;
-      color: var(--ink);
-    }
-
-    /* Section 5: Program & Overview */
-    .sec-overview {
-      background: var(--paper);
-      padding: 96px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .program-list {
-      margin: 0 0 56px;
-      padding: 0;
-      list-style: none;
-      border-top: 1px solid var(--ink);
-    }
-
-    .program-list li {
-      display: grid;
-      grid-template-columns: 140px 1fr;
-      gap: 24px;
-      padding: 22px 0;
-      border-bottom: 1px solid var(--line);
-      align-items: baseline;
-    }
-
-    .program-time {
-      font-family: var(--en);
-      font-size: 14px;
-      letter-spacing: 0.12em;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .program-time span {
-      display: block;
-      font-family: var(--sans);
-      font-size: 11.5px;
-      color: var(--ink-mute);
-      font-weight: 400;
-      margin-top: 2px;
-    }
-
-    .program-title {
-      font-family: var(--serif);
-      font-size: 16.5px;
-      font-weight: 600;
-      margin: 0 0 6px;
-      color: var(--ink);
-    }
-
-    .program-desc {
-      font-size: 13.5px;
-      line-height: 1.85;
-      color: var(--ink-soft);
-      margin: 0;
-    }
-
-    .detail-list {
-      margin: 0;
-      border-top: 1px solid var(--ink);
-    }
-
-    .detail-row {
-      display: grid;
-      grid-template-columns: 140px 1fr;
-      gap: 24px;
-      padding: 18px 0;
-      border-bottom: 1px solid var(--line);
-      font-size: 14px;
-    }
-
-    .detail-row dt {
-      color: var(--ink-mute);
-      font-weight: 500;
-    }
-
-    .detail-row dd {
-      margin: 0;
-      color: var(--ink);
-    }
-
-    .detail-row dd strong {
+      font-size: clamp(32px, 3.6vw, 44px);
       font-weight: 700;
-    }
-
-    .detail-note {
-      display: block;
-      font-size: 12.5px;
-      color: var(--ink-mute);
-      margin-top: 4px;
-      line-height: 1.7;
-    }
-
-    /* Section 6: Invitation RSVP Frame (Classic Stationery Look) */
-    .sec-rsvp {
-      background: var(--white);
-      padding: 96px 0 104px;
-      border-top: 1px solid var(--line);
-    }
-
-    .rsvp-frame {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 52px 48px;
-      border-top: 3px double var(--ink);
-      border-bottom: 3px double var(--ink);
-      text-align: center;
-    }
-
-    .rsvp-en {
-      font-family: var(--en);
-      font-size: 14px;
-      letter-spacing: 0.28em;
-      color: var(--accent);
-      text-transform: uppercase;
-      display: block;
+      line-height: 1.2;
+      color: #ffffff;
       margin-bottom: 12px;
     }
 
-    .rsvp-title {
-      font-family: var(--serif);
-      font-size: 26px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      margin: 0 0 18px;
+    .proof-val span {
+      font-size: 0.48em;
+      font-weight: 500;
+      color: #cdb188;
+      margin-left: 4px;
     }
 
-    .rsvp-lead {
-      font-size: 14px;
-      line-height: 2;
-      color: var(--ink-soft);
-      margin: 0 auto 36px;
-      max-width: 520px;
-    }
-
-    .rsvp-flow {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px 16px;
-      margin-bottom: 34px;
-      font-size: 12.5px;
-      color: var(--ink-mute);
-    }
-
-    .rsvp-flow strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    .rsvp-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      min-width: 320px;
-      padding: 20px 36px;
-      background: var(--ink);
-      color: #ffffff;
+    .proof-desc {
       font-size: 14.5px;
+      line-height: 1.9;
+      color: var(--dim);
+    }
+
+    .invite-criteria {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .crit-box {
+      padding: 24px 26px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--hair);
+      border-left: 3px solid #cdb188;
+    }
+
+    .crit-box .ctag {
+      font-family: var(--didot);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      color: #cdb188;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .crit-box h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+
+    .crit-box p {
+      font-size: 14.5px;
+      line-height: 1.9;
+      color: var(--dim);
+    }
+
+    /* 02: Session 3 Columns (Paper — NEO NEEDS Reason Style) */
+    .reason-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(22px, 3vw, 38px);
+    }
+
+    .reason-col {
+      border-top: 2px solid var(--paper-ink);
+      padding-top: 22px;
+    }
+
+    .reason-num {
+      font-family: var(--didot);
+      font-size: 36px;
+      line-height: 1;
+      color: var(--gold-deep);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .reason-kicker {
+      font-size: 13px;
       font-weight: 700;
       letter-spacing: 0.1em;
-      transition: background 0.2s ease, transform 0.2s ease;
+      color: var(--gold-deep);
+      margin-bottom: 8px;
+      display: block;
     }
 
-    .rsvp-btn:hover {
-      background: #2f2c28;
-      transform: translateY(-1px);
+    .reason-col h3 {
+      font-family: var(--serif);
+      font-size: clamp(20px, 2.2vw, 24px);
+      font-weight: 700;
+      line-height: 1.5;
+      color: var(--paper-ink);
+      margin-bottom: 14px;
     }
 
-    .rsvp-footnote {
-      margin: 18px 0 0;
+    .reason-col h3 em {
+      font-style: normal;
+      color: var(--gold-deep);
+    }
+
+    .reason-col p {
+      font-size: 15px;
+      line-height: 1.95;
+      color: var(--paper-sub);
+    }
+
+    .off-record-bar {
+      margin-top: 38px;
+      padding: 18px 22px;
+      background: var(--paper2);
+      border: 1px solid var(--hair);
+      border-left: 3px solid var(--gold-deep);
+      font-size: 14.5px;
+      line-height: 1.85;
+      color: var(--paper-ink);
+    }
+
+    /* 03: Private Table + Venue Photo (Dark) */
+    .venue-wrap {
+      margin: 0 0 38px;
+    }
+
+    .venue-wrap img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border: 1px solid var(--hair);
+    }
+
+    .venue-cap {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--dim);
+      text-align: right;
+    }
+
+    .table-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .table-box {
+      padding: 24px 22px;
+      background: #121110;
+      border: 1px solid var(--hair);
+    }
+
+    .table-box .tn {
+      font-family: var(--didot);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      color: #cdb188;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .table-box h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .table-box p {
+      font-size: 14.5px;
+      line-height: 1.9;
+      color: var(--dim);
+    }
+
+    /* 04: Speaker & Host (Paper — NEO NEEDS Trust Style) */
+    .speaker-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+      gap: clamp(28px, 4.5vw, 56px);
+      align-items: center;
+    }
+
+    .speaker-lead {
+      font-size: clamp(15.5px, 1.4vw, 17px);
+      line-height: 2.05;
+      color: var(--paper-ink);
+      margin-bottom: 24px;
+    }
+
+    .speaker-quote {
+      padding: 22px 24px;
+      background: var(--paper2);
+      border: 1px solid var(--hair);
+      border-left: 3px solid var(--gold-deep);
+      font-family: var(--serif);
+      font-size: 16px;
+      line-height: 1.95;
+      color: var(--paper-ink);
+    }
+
+    .speaker-card {
+      background: #141210;
+      color: #f2eee6;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .speaker-card img {
+      width: 128px;
+      height: 164px;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .speaker-card .sc-role {
+      font-family: var(--didot);
+      font-style: italic;
+      font-size: 12.5px;
+      letter-spacing: 0.16em;
+      color: #cdb188;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .speaker-card .sc-name {
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .speaker-card .sc-meta {
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: #d6d0c6;
+    }
+
+    /* 05: Program & Overview (Dark — NEO NEEDS Plan/Flow Style) */
+    .prog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+
+    .prog-card {
+      padding: 26px 24px;
+      background: #121110;
+      border: 1px solid var(--hair);
+    }
+
+    .prog-card.featured {
+      background: #1d1914;
+      border-color: rgba(205, 177, 136, 0.55);
+    }
+
+    .prog-step {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--didot);
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      color: #cdb188;
+      margin-bottom: 12px;
+    }
+
+    .prog-step span {
+      font-family: var(--sans);
       font-size: 12px;
-      color: var(--ink-mute);
-      line-height: 1.8;
+      padding: 2px 10px;
+      border: 1px solid rgba(205, 177, 136, 0.4);
+      color: #cdb188;
+    }
+
+    .prog-card h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .prog-card p {
+      font-size: 14.5px;
+      line-height: 1.88;
+      color: var(--dim);
+    }
+
+    .overview-dl {
+      border-top: 1px solid var(--hair);
+    }
+
+    .overview-row {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--hair2);
+      font-size: 15px;
+    }
+
+    .overview-row dt {
+      color: #cdb188;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+
+    .overview-row dd {
+      color: #ffffff;
+    }
+
+    .overview-row dd small {
+      display: block;
+      margin-top: 4px;
+      font-size: 13.5px;
+      color: var(--dim);
+    }
+
+    /* 06: FAQ (Paper — NEO NEEDS Accordion) */
+    .faq-list {
+      border-top: 1px solid var(--hair);
+    }
+
+    .faq-list details {
+      border-bottom: 1px solid var(--hair);
+    }
+
+    .faq-list summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 24px 36px 24px 0;
+      font-family: var(--serif);
+      font-size: clamp(16.5px, 1.8vw, 19px);
+      font-weight: 700;
+      color: var(--paper-ink);
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .faq-list summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-list summary::before,
+    .faq-list summary::after {
+      content: "";
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      width: 16px;
+      height: 1.5px;
+      background: var(--paper-ink);
+      transition: transform 0.25s ease;
+    }
+
+    .faq-list summary::after {
+      transform: rotate(90deg);
+    }
+
+    .faq-list details[open] summary::after {
+      transform: rotate(0deg);
+    }
+
+    .faq-a {
+      padding: 0 0 24px;
+      font-size: 15px;
+      line-height: 2;
+      color: var(--paper-sub);
+      max-width: 780px;
+    }
+
+    /* 07: Flow + Final CTA (Dark) */
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 52px;
+    }
+
+    .flow-step {
+      padding: 22px 0 0;
+      border-top: 1px solid var(--hair);
+    }
+
+    .flow-step .fn {
+      font-family: var(--didot);
+      font-size: 14px;
+      letter-spacing: 0.18em;
+      color: #cdb188;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .flow-step h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .flow-step p {
+      font-size: 14.5px;
+      line-height: 1.9;
+      color: var(--dim);
+    }
+
+    .final-box {
+      text-align: center;
+      padding: clamp(36px, 5vw, 56px) clamp(20px, 4vw, 48px);
+      background: radial-gradient(100% 100% at 50% 0%, rgba(205, 177, 136, 0.14), rgba(18, 17, 16, 0.96) 72%);
+      border: 1px solid rgba(205, 177, 136, 0.35);
+    }
+
+    .final-box h2 {
+      font-family: var(--serif);
+      font-size: clamp(26px, 4vw, 42px);
+      font-weight: 700;
+      line-height: 1.4;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .final-box h2 em {
+      font-style: normal;
+      color: #cdb188;
+    }
+
+    .final-box p {
+      font-size: 15px;
+      line-height: 1.95;
+      color: var(--dim);
+      max-width: 560px;
+      margin: 0 auto 30px;
+    }
+
+    .final-btn {
+      display: inline-grid;
+      justify-items: center;
+      gap: 3px;
+      padding: 18px 46px 16px;
+      border-radius: 999px;
+      background: #cdb188;
+      color: #141210;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+      transition: transform 0.2s var(--ease), filter 0.2s ease;
+    }
+
+    .final-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .final-btn .lbl {
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+
+    .final-btn small {
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0.85;
+    }
+
+    .final-note {
+      margin-top: 18px !important;
+      margin-bottom: 0 !important;
+      font-size: 13px !important;
+      color: #a6a095 !important;
     }
 
     /* Footer */
-    .site-footer {
-      background: var(--paper);
-      border-top: 1px solid var(--line);
-      padding: 36px 0;
+    footer {
+      background: #070707;
+      border-top: 1px solid rgba(236, 232, 223, 0.12);
+      padding: 34px clamp(18px, 5vw, 56px);
     }
 
-    .footer-inner {
-      max-width: var(--container);
+    .footer-in {
+      max-width: 1100px;
       margin: 0 auto;
-      padding: 0 36px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
     }
 
-    .footer-inner img {
+    .footer-in img {
       height: 17px;
       width: auto;
-      opacity: 0.85;
+      filter: brightness(0) invert(1);
+      opacity: 0.82;
     }
 
-    .footer-inner span {
-      font-family: var(--en);
-      font-size: 12px;
-      letter-spacing: 0.18em;
-      color: var(--ink-mute);
+    .footer-in p {
+      font-family: var(--didot);
+      font-size: 12.5px;
+      letter-spacing: 0.16em;
+      color: #a6a095;
       text-transform: uppercase;
     }
 
-    /* Responsive: Tablet / 728px */
-    @media (max-width: 820px) {
-      .wrap,
-      .header-inner,
-      .venue-caption,
-      .footer-inner {
-        padding-left: 24px;
-        padding-right: 24px;
-      }
-
-      .hero-spread {
-        grid-template-columns: 1.1fr 0.9fr;
-        min-height: 520px;
-      }
-
-      .hero-copy {
-        padding: 48px 28px 44px 28px;
-      }
-
-      .hero-title {
-        font-size: 24px;
-      }
-
-      .editorial-grid {
+    /* Responsive: Tablet & 728px */
+    @media (max-width: 860px) {
+      .hero-grid {
         grid-template-columns: 1fr;
         gap: 24px;
       }
 
-      .speaker-layout {
-        grid-template-columns: 220px 1fr;
-        gap: 32px;
+      .hero-body {
+        padding: 32px 0 12px;
       }
 
-      .fact-value {
-        font-size: 28px;
+      .hero-photo-col {
+        padding-top: 0;
+        padding-bottom: 40px;
+      }
+
+      .hero-photo-frame {
+        max-width: 480px;
+        aspect-ratio: 4 / 4.3;
+      }
+
+      .proof-grid,
+      .invite-criteria,
+      .reason-grid,
+      .table-grid,
+      .speaker-grid,
+      .prog-grid,
+      .flow-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .proof-item {
+        padding: 24px 0;
+      }
+
+      .proof-item + .proof-item {
+        padding-left: 0;
+        border-left: 0;
+        border-top: 1px solid var(--hair);
+      }
+
+      section[data-n]::before {
+        display: none;
       }
     }
 
-    /* Responsive: Mobile (Full-bleed Poster Hero) */
-    @media (max-width: 640px) {
-      .header-inner {
-        height: 60px;
-        padding: 0 20px;
+    /* Responsive: Mobile */
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 32px;
       }
 
-      .brand-sep,
-      .brand-sub {
-        display: none;
+      .statement .big {
+        font-size: 25px;
       }
 
-      .wrap,
-      .venue-caption,
-      .footer-inner {
+      .fv-cta,
+      .final-btn {
+        width: 100%;
         padding-left: 20px;
         padding-right: 20px;
       }
 
-      /* Mobile Poster Hero */
-      .hero-spread {
-        display: flex;
-        flex-direction: column-reverse;
-        min-height: auto;
+      .speaker-card {
+        grid-template-columns: 96px 1fr;
+        gap: 14px;
+        padding: 18px;
       }
 
-      .hero-visual {
-        min-height: auto;
-        aspect-ratio: 4 / 5;
-        width: 100%;
+      .speaker-card img {
+        width: 96px;
+        height: 124px;
       }
 
-      .hero-visual img {
-        object-position: 50% 15%;
-      }
-
-      .hero-copy {
-        padding: 36px 20px 44px;
-      }
-
-      .hero-meta-top {
-        margin-bottom: 24px;
-        font-size: 10.5px;
-      }
-
-      .hero-title {
-        font-size: 23px;
-        margin-bottom: 20px;
-      }
-
-      .hero-lead {
-        font-size: 14px;
-        margin-bottom: 28px;
-      }
-
-      .hero-action {
-        width: 100%;
-        justify-content: space-between;
-        padding: 16px 22px;
-      }
-
-      .hero-foot-strip {
-        margin-top: 32px;
-        gap: 8px 20px;
-      }
-
-      .sec-letter,
-      .sec-session,
-      .sec-speaker,
-      .sec-overview,
-      .sec-rsvp {
-        padding: 68px 0;
-      }
-
-      .sec-table {
-        padding-bottom: 68px;
-      }
-
-      .venue-hero {
-        margin-bottom: 44px;
-      }
-
-      .letter-headline,
-      .session-intro h3,
-      .rsvp-title {
-        font-size: 22px;
-      }
-
-      .fact-band {
-        margin-top: 48px;
-        grid-template-columns: 1fr;
-      }
-
-      .fact-col {
-        padding: 24px 0;
-      }
-
-      .fact-col + .fact-col {
-        padding-left: 0;
-        border-left: none;
-        border-top: 1px solid var(--line);
-      }
-
-      .session-row {
-        grid-template-columns: 1fr;
-        gap: 10px;
-        padding: 26px 0;
-      }
-
-      .session-idx {
-        font-size: 30px;
-      }
-
-      .table-points,
-      .speaker-layout {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
-
-      .speaker-photo {
-        max-width: 260px;
-      }
-
-      .program-list li,
-      .detail-row {
+      .overview-row {
         grid-template-columns: 1fr;
         gap: 6px;
       }
 
-      .rsvp-frame {
-        padding: 36px 16px;
-      }
-
-      .rsvp-btn {
-        min-width: 0;
-        width: 100%;
-        padding: 18px 20px;
-        font-size: 14px;
-      }
-
-      .footer-inner {
+      .footer-in {
         flex-direction: column;
         align-items: flex-start;
       }
@@ -960,315 +1133,394 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="header-inner">
-      <div class="brand">
-        <img src="assets/ailes-logo.png" alt="AILES.inc">
-        <span class="brand-sep" aria-hidden="true"></span>
-        <span class="brand-sub">SKILL SKIP PARTNER EXCLUSIVE</span>
-      </div>
-      <a class="nav-link" href="#rsvp">参加のお申し込み</a>
-    </div>
+    <a class="logo-wrap" href="#">
+      <img src="assets/ailes-logo.png" alt="AILES.inc">
+      <span class="logo-tag">PARTNER EXCLUSIVE</span>
+    </a>
+
+    <nav class="gnav" aria-label="ページ内ナビゲーション">
+      <a href="#invitation">招待について</a>
+      <a href="#session">話す内容</a>
+      <a href="#table">交流会</a>
+      <a href="#speaker">登壇者</a>
+      <a href="#overview">開催概要</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+
+    <a class="nav-cta" href="#rsvp">参加を申し込む</a>
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- HERO (Dark) -->
     <section class="hero">
-      <div class="hero-spread">
-        <div class="hero-copy">
-          <div>
-            <p class="hero-meta-top">PRIVATE INVITATION — FEB 2027</p>
-            <p class="hero-kicker">スキルスキップ特別パートナーオフ会</p>
-            <h1 class="hero-title">
-              <span class="phrase">年間5,000万円を売り上げる、</span><br>
-              <span class="phrase">クリエイター生存戦略。</span>
-            </h1>
-            <p class="hero-lead">
-              スキルスキップのPRに長期的に取り組んでくださっているパートナー様、成果を出されている方だけに個別でご案内している、10名限定の勉強会・交流会です。
-            </p>
-            <a class="hero-action" href="#rsvp">
-              <span>招待枠で申し込む</span>
-              <span class="hero-action-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </div>
+      <div class="hero-grid">
+        <div class="hero-body">
+          <p class="hero-kicker">スキルスキップ特別パートナーオフ会｜2027.02</p>
+          <h1>
+            <span class="l1">年間<em>5,000万円</em>の、</span>
+            <span class="l2"><em>生存戦略</em>を、</span>
+            <span class="l3">限定10名だけに。</span>
+          </h1>
+          <p class="hero-lead">
+            長期パートナー様・成果実績のある発信者様だけに個別でご案内している、完全招待制の特別勉強会＆クローズド交流会です。
+          </p>
 
-          <div class="hero-foot-strip">
-            <span>日時<strong>2027年2月 平日（調整中）</strong></span>
+          <a class="fv-cta" href="#rsvp">
+            <span class="lbl">招待枠で参加を申し込む</span>
+            <small>Googleフォーム・所要1分・参加無料</small>
+          </a>
+
+          <div class="hero-meta">
+            <span>開催<strong>2027年2月 平日（調整中）</strong></span>
             <span>会場<strong>都内某所</strong></span>
             <span>定員<strong>限定10名</strong></span>
             <span>会費<strong>無料</strong></span>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <img src="assets/shogokko.jpg" alt="メインスピーカー しょうごっこ">
-          <span class="hero-visual-caption">SPEAKER / しょうごっこ</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- 01: INVITATION LETTER -->
-    <section class="sec-letter">
-      <div class="wrap">
-        <div class="editorial-grid">
-          <div class="sec-label">
-            <span class="sec-num">01 / INVITATION</span>
-            <h2>ご招待について</h2>
-          </div>
-
-          <div>
-            <h3 class="letter-headline">
-              <span class="phrase">一般募集は行っていません。</span><br>
-              <span class="phrase">限られた10名の方だけに、</span><span class="phrase">お送りしています。</span>
-            </h3>
-            <div class="letter-body">
-              <p>
-                今回のオフ会は、SNSでの告知や公募を一切行わず、日頃からスキルスキップのPRに丁寧に向き合ってくださっているパートナー様、そして実際に成果を出されている発信者様だけに個別でお声がけしています。
-              </p>
-              <p>
-                すでに結果を出されている方だからこそぶつかる「もう一段の伸ばし方」や「この先も長く売れ続けるための戦略」を、同じ立場・同じ温度感の仲間とじっくり話せる場をつくりたい。そのために、あえて10名限定という少人数にしました。
-              </p>
+        <div class="hero-photo-col">
+          <div class="hero-photo-frame">
+            <img src="assets/shogokko.jpg" alt="メインスピーカー しょうごっこ">
+            <div class="hero-photo-tag">
+              <div>
+                <span class="role">Main Speaker</span>
+                <span class="name">しょうごっこ</span>
+              </div>
+              <div class="stat">年間売上 5,000万円超<br>スキルスキップ PR実践者</div>
             </div>
-          </div>
-        </div>
-
-        <div class="fact-band">
-          <div class="fact-col">
-            <span class="fact-label">TRACK RECORD</span>
-            <p class="fact-value">5,000<span>万円 / 年</span></p>
-            <p class="fact-desc">登壇するしょうごっこ自身の年間売上実績。再現できる思考と設計だけを共有します。</p>
-          </div>
-          <div class="fact-col">
-            <span class="fact-label">CAPACITY</span>
-            <p class="fact-value">10<span>名限定</span></p>
-            <p class="fact-desc">長期パートナー様と成果実績者様のみの完全招待制。先着順でのご案内となります。</p>
-          </div>
-          <div class="fact-col">
-            <span class="fact-label">CLOSED SESSION</span>
-            <p class="fact-value">完全非公開</p>
-            <p class="fact-desc">録音・SNSへの詳細転載はなし。クローズドな場だからこそ話せるリアルな数字と工夫に触れられます。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 02: SPECIAL SESSION -->
-    <section class="sec-session">
-      <div class="wrap">
-        <div class="editorial-grid">
-          <div class="sec-label">
-            <span class="sec-num">02 / SESSION</span>
-            <h2>特別セッション</h2>
-          </div>
+    <!-- STATEMENT BAND (Paper) -->
+    <section class="tone-paper statement">
+      <div class="sec">
+        <p class="big">
+          <span class="nb">発信力は、<em>資産</em>になる。</span><br>
+          <span class="nb">PRの設計は、<em>売上</em>になる。</span>
+        </p>
+        <p class="lead">
+          同じフォロワー数でも、同じ商材を紹介しても、成果にははっきり差がつきます。<br>
+          その差を生んでいるのは、運でもバズでもなく「売れる構造」と「長く生き残るための設計」です。
+        </p>
+        <p class="lead">
+          今回のオフ会では、年間5,000万円を売り上げるしょうごっこが、表のSNSでは書けない数字と実務のリアルを10名だけに共有します。
+        </p>
+      </div>
+    </section>
 
+    <!-- 01: INVITATION (Dark) -->
+    <section class="tone-dark" id="invitation" data-n="01">
+      <div class="sec">
+        <div class="shead">
+          <span class="ix">01</span>
           <div>
-            <div class="session-intro">
-              <h3>
-                <span class="phrase">表のSNSでは書けない、</span><br>
-                <span class="phrase">成果を伸ばし続けるための</span><span class="phrase">実践と戦略。</span>
-              </h3>
-              <p>
-                年間5,000万円を売り上げるしょうごっこが、実際に何を変え、どうPRとアカウントを組み立てているのか。精神論ではなく、明日からご自身の発信にそのまま活かせる判断基準を共有します。
-              </p>
-            </div>
-
-            <div class="session-rows">
-              <article class="session-row">
-                <div class="session-idx">01</div>
-                <div>
-                  <h4>なぜ、同じPRでも成果に差がつくのか</h4>
-                  <p>フォロワーとの信頼を削らずに反応を伸ばす訴求の組み立て方。投稿への熱量がそのまま結果に変わる、導入からクロージングまでの設計を実例ベースでお話しします。</p>
-                </div>
-              </article>
-
-              <article class="session-row">
-                <div class="session-idx">02</div>
-                <div>
-                  <h4>一過性で終わらせない「クリエイター生存戦略」</h4>
-                  <p>アルゴリズムの変化や単発の案件に振り回されず、複数の収益の柱とリスク回避をどう作っているのか。長く売れ続ける発信者がやっていること、逆にやらないことを整理します。</p>
-                </div>
-              </article>
-
-              <article class="session-row">
-                <div class="session-idx">03</div>
-                <div>
-                  <h4>10名だけの公開Q&A・壁打ち</h4>
-                  <p>一方通行の講義ではなく、参加される皆さんのアカウント状況やPRでの課題に合わせてその場で深掘りします。普段は聞きづらい数字感や試行錯誤も、そのままご質問いただけます。</p>
-                </div>
-              </article>
-            </div>
-
-            <p class="off-record">
-              ※ 当日のセッション内容は外部公開・SNSでの詳細転載を控える前提で進行します。安心して踏み込んだテーマまでご相談ください。
+            <p class="eyeb">Invitation</p>
+            <h2 class="htitle"><span class="nb">一般募集は、</span><span class="nb"><em>一切しない</em>。</span></h2>
+            <p class="subn">
+              SNSでの告知や公募は行いません。日頃からスキルスキップのPRに丁寧に向き合ってくださっている方、すでに結果を出されている方だけに個別でお声がけしています。
             </p>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- 03: PRIVATE TABLE & VENUE -->
-    <section class="sec-table">
-      <figure class="venue-hero">
-        <img src="assets/venue-ambiance.jpg" alt="都内プライベートダイニングのイメージ">
-        <figcaption class="venue-caption">※ 会場写真はイメージです。確定後、都内のプライベート空間をご参加者様のみへご案内します。</figcaption>
-      </figure>
-
-      <div class="wrap">
-        <div class="editorial-grid">
-          <div class="sec-label">
-            <span class="sec-num">03 / PRIVATE TABLE</span>
-            <h2>限定10名の交流会</h2>
+        <div class="proof-grid">
+          <div class="proof-item">
+            <span class="proof-en">Track Record</span>
+            <p class="proof-val">5,000<span>万円 / 年</span></p>
+            <p class="proof-desc">登壇するしょうごっこ自身の年間売上実績。机上の空論ではなく、今まさに機能している設計を共有します。</p>
           </div>
+          <div class="proof-item">
+            <span class="proof-en">Capacity</span>
+            <p class="proof-val">10<span>名限定</span></p>
+            <p class="proof-desc">同じ温度感のパートナーだけが集まる完全招待制。先着10名に達した時点で受付を締め切ります。</p>
+          </div>
+          <div class="proof-item">
+            <span class="proof-en">Off the Record</span>
+            <p class="proof-val">完全非公開</p>
+            <p class="proof-desc">録音・SNSへの詳細転載はなし。オフレコ前提だからこそ話せる、数字と検証の裏側まで踏み込みます。</p>
+          </div>
+        </div>
 
-          <div>
-            <h3 class="letter-headline">
-              <span class="phrase">10人でひとつのテーブルを囲み、</span><br>
-              <span class="phrase">本音で話せる時間。</span>
-            </h3>
-            <div class="letter-body">
-              <p>
-                大人数の立食パーティーのように、表面的な挨拶だけで終わる会ではありません。セッションの後は、美味しいお食事とお飲み物を囲みながら、しょうごっこや他のパートナー様とじっくりお話しいただける交流会をご用意しています。
-              </p>
-            </div>
-
-            <div class="table-points">
-              <div class="table-point">
-                <h4>第一線のパートナー同士の横のつながり</h4>
-                <p>普段は周囲に話しづらい収益化や発信の悩みも、同じステージで取り組む仲間だからこそ率直に情報交換できます。</p>
-              </div>
-              <div class="table-point">
-                <h4>運営責任者と直接話せる機会</h4>
-                <p>当日はAILESのスキルスキップ運営メンバーも同席します。今後のPR企画やサポート体制のご要望も、その場で直接お聞かせください。</p>
-              </div>
-            </div>
+        <div class="invite-criteria">
+          <div class="crit-box">
+            <span class="ctag">TARGET 01</span>
+            <h3>長期で取り組んでくださっているパートナー様</h3>
+            <p>単発のPRにとどまらず、視聴者様と誠実に向き合いながら継続的に発信してくださっている方をご招待しています。</p>
+          </div>
+          <div class="crit-box">
+            <span class="ctag">TARGET 02</span>
+            <h3>スキルスキップPRで成果を出されている方</h3>
+            <p>実績がある方だからこそ、訴求や導線をもう一段引き上げる具体策をそのまま持ち帰っていただけます。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 04: SPEAKER -->
-    <section class="sec-speaker">
-      <div class="wrap">
-        <div class="speaker-layout">
-          <div class="speaker-photo">
-            <img src="assets/invitation-hero.jpg" alt="しょうごっこ">
-          </div>
-
+    <!-- 02: SESSION (Paper) -->
+    <section class="tone-paper" id="session" data-n="02">
+      <div class="sec">
+        <div class="shead">
+          <span class="ix">02</span>
           <div>
-            <span class="speaker-role">04 / Main Speaker</span>
-            <h2 class="speaker-name">しょうごっこ</h2>
-            <p class="speaker-sub">クリエイター / 年間売上5,000万円超のPR実践者</p>
-            <p class="speaker-bio">
-              自身のSNS・動画発信を通じて年間5,000万円以上の売上を生み出すトップクリエイター。スキルスキップのPRにおいても高い継続実績を持ち、発信者目線での訴求設計やパートナー支援にも携わる。
+            <p class="eyeb">Special Session</p>
+            <h2 class="htitle"><span class="nb">表では書けない、</span><span class="nb"><em>3つ</em>の話。</span></h2>
+            <p class="subn">
+              精神論や一般的なSNS論は省き、年間5,000万円を売り上げ続けるために実際に変えたこと・やめたことだけを掘り下げます。
+            </p>
+          </div>
+        </div>
+
+        <div class="reason-grid">
+          <article class="reason-col">
+            <span class="reason-num">01</span>
+            <span class="reason-kicker">成果を伸ばすPR設計</span>
+            <h3>なぜ同じPRでも、<em>売上</em>に差がつくのか</h3>
+            <p>フォロワーの信頼を損なわず、自然と申し込みにつながる訴求の組み立て方。発信の熱量がそのまま結果に変わる導入〜クロージングのリアルを解説します。</p>
+          </article>
+
+          <article class="reason-col">
+            <span class="reason-num">02</span>
+            <span class="reason-kicker">クリエイター生存戦略</span>
+            <h3><span class="nb">一過性で終わらせない、</span><span class="nb"><em>資産</em>の作り方</span></h3>
+            <p>アルゴリズムやトレンドの変化に振り回されず、複数の収益の柱とリスク回避をどう設計しているのか。長く生き残るクリエイターの意思決定基準を共有します。</p>
+          </article>
+
+          <article class="reason-col">
+            <span class="reason-num">03</span>
+            <span class="reason-kicker">10名だけの公開壁打ち</span>
+            <h3><span class="nb">自分のアカウントを、</span><span class="nb">その場で<em>深掘り</em></span></h3>
+            <p>一方通行のセミナーではなく、参加者のアカウント状況やPRの悩みに合わせて直接ディスカッション。普段は聞きづらい数字感や試行錯誤もそのまま質問できます。</p>
+          </article>
+        </div>
+
+        <div class="off-record-bar">
+          <strong>オフレコ開催について：</strong>当日は具体的な事例や数字にも触れるため、セッション内容のSNSへの詳細転載・録音は控えていただく前提で進行します。
+        </div>
+      </div>
+    </section>
+
+    <!-- 03: PRIVATE TABLE (Dark) -->
+    <section class="tone-dark" id="table" data-n="03">
+      <div class="sec">
+        <div class="shead">
+          <span class="ix">03</span>
+          <div>
+            <p class="eyeb">Private Table</p>
+            <h2 class="htitle"><span class="nb">10人で囲む、</span><span class="nb"><em>本音</em>のテーブル。</span></h2>
+            <p class="subn">
+              大人数の立食パーティーのように名刺交換だけで終わる会ではありません。セッション後は、美味しいお食事を囲みながらじっくり話せる交流会をご用意しています。
+            </p>
+          </div>
+        </div>
+
+        <figure class="venue-wrap">
+          <img src="assets/venue-ambiance.jpg" alt="都内プライベートダイニングのイメージ">
+          <figcaption class="venue-cap">※ 会場写真はイメージです。確定後、都内のプライベート空間をご参加者様のみへ個別にご案内します。</figcaption>
+        </figure>
+
+        <div class="table-grid">
+          <div class="table-box">
+            <span class="tn">POINT 01</span>
+            <h3>同じステージの仲間と出会える</h3>
+            <p>実力派のPRパートナー10名だけの少人数だからこそ、表面的な挨拶で終わらず、次のコラボや情報交換につながる関係が築けます。</p>
+          </div>
+          <div class="table-box">
+            <span class="tn">POINT 02</span>
+            <h3>周りに言えない悩みをそのまま話せる</h3>
+            <p>収益化や発信の迷いなど、普段はSNS上でも友人にも話しづらいリアルなテーマを、お食事を囲みながらフラットに語り合えます。</p>
+          </div>
+          <div class="table-box">
+            <span class="tn">POINT 03</span>
+            <h3>運営責任者と直接相談できる</h3>
+            <p>当日はAILESのスキルスキップ運営責任者も同席。今後のPR企画やサポート体制など、さらに成果を伸ばすための連携も直接相談できます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04: SPEAKER (Paper) -->
+    <section class="tone-paper" id="speaker" data-n="04">
+      <div class="sec">
+        <div class="shead">
+          <span class="ix">04</span>
+          <div>
+            <p class="eyeb">Main Speaker</p>
+            <h2 class="htitle"><span class="nb">登壇するのは、</span><span class="nb"><em>年間5,000万円</em>の実践者。</span></h2>
+          </div>
+        </div>
+
+        <div class="speaker-grid">
+          <div>
+            <p class="speaker-lead">
+              自身のSNS・動画発信を通じて年間5,000万円以上の売上を生み出し続けるトップクリエイター。スキルスキップのPRにおいても高い継続実績を持ち、発信者目線での訴求設計やパートナー支援にも携わっています。
             </p>
             <blockquote class="speaker-quote">
-              「すでに結果を出されている皆さんだからこそ、訴求の切り口や設計を少し変えるだけで、もう一段大きく伸びる余白がたくさんあります。当日は堅苦しい場ではなく、普段なかなか話せない工夫や失敗談をざっくばらんに共有できれば嬉しいです。」
+              「すでにスキルスキップで結果を出されている皆さんだからこそ、訴求の切り口や設計を少し変えるだけで、もう一段大きく伸びる余白がたくさんあります。当日は堅苦しい勉強会ではなく、普段なかなか話せない工夫や失敗談をざっくばらんに共有できれば嬉しいです。」
             </blockquote>
           </div>
+
+          <div class="speaker-card">
+            <img src="assets/invitation-hero.jpg" alt="しょうごっこ">
+            <div>
+              <span class="sc-role">Main Speaker / Host</span>
+              <div class="sc-name">しょうごっこ</div>
+              <p class="sc-meta">
+                年間売上 5,000万円超<br>
+                スキルスキップ トップPR実践者<br>
+                クリエイター戦略・発信設計
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 05: PROGRAM & OVERVIEW -->
-    <section class="sec-overview">
-      <div class="wrap">
-        <div class="editorial-grid">
-          <div class="sec-label">
-            <span class="sec-num">05 / OVERVIEW</span>
-            <h2>当日の流れ・概要</h2>
-          </div>
-
+    <!-- 05: PROGRAM & OVERVIEW (Dark) -->
+    <section class="tone-dark" id="overview" data-n="05">
+      <div class="sec">
+        <div class="shead">
+          <span class="ix">05</span>
           <div>
-            <ol class="program-list">
-              <li>
-                <div class="program-time">PART 01<span>約60分</span></div>
-                <div>
-                  <h3 class="program-title">特別セッション『年間5,000万円を生む、クリエイター生存戦略』</h3>
-                  <p class="program-desc">しょうごっこによる事例共有と対談形式で、成果を伸ばし続けるPR設計と長期戦略のリアルを共有します。</p>
-                </div>
-              </li>
-              <li>
-                <div class="program-time">PART 02<span>約30分</span></div>
-                <div>
-                  <h3 class="program-title">公開Q&A・壁打ち</h3>
-                  <p class="program-desc">事前アンケートや当日のご質問をもとに、ご自身のアカウント・PRに活かせる具体策をその場で議論します。</p>
-                </div>
-              </li>
-              <li>
-                <div class="program-time">PART 03<span>約90分</span></div>
-                <div>
-                  <h3 class="program-title">限定10名 クローズド食事・交流会</h3>
-                  <p class="program-desc">お食事とお飲み物を楽しみながら、参加者様同士・しょうごっこ・運営メンバーで自由に情報交換を行います。</p>
-                </div>
-              </li>
-            </ol>
-
-            <dl class="detail-list">
-              <div class="detail-row">
-                <dt>イベント名</dt>
-                <dd><strong>スキルスキップ 特別パートナーオフ会</strong><span class="detail-note">年間5,000万円を売り上げる、クリエイター生存戦略</span></dd>
-              </div>
-              <div class="detail-row">
-                <dt>開催日時</dt>
-                <dd><strong>2027年2月 平日（昼帯・約3時間予定）</strong><span class="detail-note">※ 現在、最終日程を調整中です。確定次第、お申し込みいただいた方へ優先的にご案内します。</span></dd>
-              </div>
-              <div class="detail-row">
-                <dt>開催場所</dt>
-                <dd><strong>都内某所</strong><span class="detail-note">※ プライバシー保護のため、ご参加確定者様のみへ詳細をお伝えします。</span></dd>
-              </div>
-              <div class="detail-row">
-                <dt>定員・対象</dt>
-                <dd><strong>限定10名（完全招待制）</strong><span class="detail-note">※ 本ページをご案内したパートナー様のみお申し込みいただけます。</span></dd>
-              </div>
-              <div class="detail-row">
-                <dt>参加費</dt>
-                <dd><strong>無料（特別ご招待）</strong><span class="detail-note">※ お食事・お飲み物はこちらでご用意いたします。</span></dd>
-              </div>
-              <div class="detail-row">
-                <dt>主催</dt>
-                <dd>AILES株式会社（スキルスキップ運営事務局）</dd>
-              </div>
-            </dl>
+            <p class="eyeb">Program &amp; Overview</p>
+            <h2 class="htitle"><span class="nb">3時間で持ち帰る、</span><span class="nb"><em>次の一手</em>。</span></h2>
+            <p class="subn">
+              インプットだけで終わらず、壁打ちと交流までを1日で完結させる3部構成です。
+            </p>
           </div>
+        </div>
+
+        <div class="prog-grid">
+          <div class="prog-card featured">
+            <div class="prog-step">PART 01 <span>約60分</span></div>
+            <h3>特別セッション『クリエイター生存戦略』</h3>
+            <p>しょうごっこによる事例共有・対談形式で、成果を伸ばし続けるPR設計と長期戦略のリアルを深掘りします。</p>
+          </div>
+          <div class="prog-card">
+            <div class="prog-step">PART 02 <span>約30分</span></div>
+            <h3>少人数Q&A・公開壁打ち</h3>
+            <p>事前アンケートや当日のご質問をもとに、ご自身のアカウント・PRにすぐ活かせる改善ヒントを議論します。</p>
+          </div>
+          <div class="prog-card">
+            <div class="prog-step">PART 03 <span>約90分</span></div>
+            <h3>限定10名 クローズド交流会</h3>
+            <p>お食事とお飲み物を囲みながら、しょうごっこ・参加パートナー様同士・AILES運営陣で自由に情報交換します。</p>
+          </div>
+        </div>
+
+        <dl class="overview-dl">
+          <div class="overview-row">
+            <dt>イベント名</dt>
+            <dd>スキルスキップ 特別パートナーオフ会<small>〜年間5,000万円を売り上げる、クリエイター生存戦略〜</small></dd>
+          </div>
+          <div class="overview-row">
+            <dt>開催日時</dt>
+            <dd>2027年2月 平日（昼帯・約3時間予定）<small>※ 現在、しょうごっこ氏と最終日程を調整中です。確定次第、お申し込みいただいた方へ優先的にご案内します。</small></dd>
+          </div>
+          <div class="overview-row">
+            <dt>開催場所</dt>
+            <dd>都内某所（アクセスの良いプライベート空間）<small>※ プライバシー保護のため、ご参加確定者様のみへ詳細をお伝えします。</small></dd>
+          </div>
+          <div class="overview-row">
+            <dt>定員・対象</dt>
+            <dd>限定10名（完全招待制・先着順）<small>※ 本ページを個別にご案内したパートナー様のみお申し込みいただけます。</small></dd>
+          </div>
+          <div class="overview-row">
+            <dt>参加費</dt>
+            <dd>無料（特別ご招待）<small>※ お食事・お飲み物はこちらでご用意いたします。</small></dd>
+          </div>
+          <div class="overview-row">
+            <dt>主催</dt>
+            <dd>AILES株式会社（スキルスキップ運営事務局）</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 06: FAQ (Paper) -->
+    <section class="tone-paper" id="faq" data-n="06">
+      <div class="sec">
+        <div class="shead">
+          <span class="ix">06</span>
+          <div>
+            <p class="eyeb">FAQ</p>
+            <h2 class="htitle">よくある<em>質問</em>。</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>2月の具体的な日程がまだ決まっていなくても申し込めますか？</summary>
+            <p class="faq-a">はい、もちろんです。フォーム内に「ご都合の良い曜日・NG日程」をご記入いただける欄をご用意しています。ご参加希望の方を優先しつつ日程を最終確定し、個別にご連絡いたします。</p>
+          </details>
+          <details>
+            <summary>参加費やお食事代は本当に無料ですか？</summary>
+            <p class="faq-a">はい、完全無料（特別ご招待）です。会場費・お食事・お飲み物はすべて運営側でご用意いたしますので、当日は手ぶらでお越しください。</p>
+          </details>
+          <details>
+            <summary>顔出しや当日の様子がSNSに投稿されることはありますか？</summary>
+            <p class="faq-a">ご本人の許可なくお顔やアカウント名がSNS等に出ることは一切ありません。顔出しNGの方にも安心してご参加いただけるよう、撮影・掲載ルールは当日しっかり配慮いたします。</p>
+          </details>
+          <details>
+            <summary>当日は何か準備していくものはありますか？</summary>
+            <p class="faq-a">特別な準備は不要です。もししょうごっこや運営に直接聞いてみたいテーマ（訴求の悩み、今後の発信方針など）があれば、フォームの自由記入欄にお書きいただけると当日のセッションに反映いたします。</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- 06: RSVP -->
-    <section class="sec-rsvp" id="rsvp">
-      <div class="wrap">
-        <div class="rsvp-frame">
-          <span class="rsvp-en">RSVP</span>
-          <h2 class="rsvp-title">招待枠への参加お申し込み</h2>
-          <p class="rsvp-lead">
-            下記ボタンより専用フォーム（Googleフォーム・所要約1分）へご回答ください。お席が10名限りのため、ご参加をご希望の方はお早めにお申し込みいただけますと幸いです。
-          </p>
-
-          <div class="rsvp-flow">
-            <span><strong>1.</strong> フォーム回答（1分）</span>
-            <span aria-hidden="true">/</span>
-            <span><strong>2.</strong> 運営より会場・確定日をご案内</span>
-            <span aria-hidden="true">/</span>
-            <span><strong>3.</strong> 当日ご参加（無料）</span>
+    <!-- 07: FLOW & FINAL RSVP (Dark) -->
+    <section class="tone-dark" id="rsvp" data-n="07">
+      <div class="sec">
+        <div class="shead">
+          <span class="ix">07</span>
+          <div>
+            <p class="eyeb">Flow &amp; Entry</p>
+            <h2 class="htitle"><span class="nb">お申し込みは、</span><span class="nb"><em>3ステップ</em>。</span></h2>
           </div>
+        </div>
+
+        <div class="flow-grid">
+          <div class="flow-step">
+            <span class="fn">STEP 01</span>
+            <h3>Googleフォームに回答</h3>
+            <p>下のボタンから、お名前・アカウントURL・ご希望日程を入力するだけ（所要時間 約1分）。</p>
+          </div>
+          <div class="flow-step">
+            <span class="fn">STEP 02</span>
+            <h3>確定日・会場をご案内</h3>
+            <p>お席を確保のうえ、運営担当者より確定日程と都内会場の詳細を個別にお送りします。</p>
+          </div>
+          <div class="flow-step">
+            <span class="fn">STEP 03</span>
+            <h3>当日ご参加（無料）</h3>
+            <p>美味しいお食事をご用意してお待ちしております。当日はそのまま会場へお越しください。</p>
+          </div>
+        </div>
+
+        <div class="final-box">
+          <h2>お席は、<em>限定10名</em>限り。</h2>
+          <p>
+            定員に達し次第、ご案内を締め切らせていただきます。<br>
+            ご参加をご希望の方は、下記フォームよりお早めにお申し込みください。
+          </p>
 
           <!-- Googleフォーム確定後、下の href を差し替えてください -->
-          <a class="rsvp-btn" id="googleFormBtn" href="https://docs.google.com/forms/d/e/REPLACE_WITH_GOOGLE_FORM_ID/viewform" target="_blank" rel="noopener noreferrer">
-            <span>専用フォームから参加を申し込む</span>
-            <span aria-hidden="true">&rarr;</span>
+          <a class="final-btn" id="googleFormBtn" href="https://docs.google.com/forms/d/e/REPLACE_WITH_GOOGLE_FORM_ID/viewform" target="_blank" rel="noopener noreferrer">
+            <span class="lbl">専用フォームから参加を申し込む</span>
+            <small>Googleフォームが開きます・所要1分</small>
           </a>
 
-          <p class="rsvp-footnote">
-            Googleフォームが別タブで開きます。ご回答内容は運営事務局のみで管理し、外部へ公開することはありません。
-          </p>
+          <p class="final-note">※ ご回答内容は運営事務局のみで管理し、外部へ公開されることはありません。</p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
+  <footer>
+    <div class="footer-in">
       <img src="assets/ailes-logo.png" alt="AILES.inc">
-      <span>Skill Skip Partner Exclusive · Feb 2027</span>
+      <p>Skill Skip Partner Exclusive · Feb 2027</p>
     </div>
   </footer>
 </body>
